@@ -1,0 +1,9 @@
+{
+  "name": "hostino-vercel-ai-sdk-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": { "ai": "6.0.343", "@ai-sdk/mcp": "1.0.108", "@ai-sdk/anthropic": "3.0.146" }
+}
